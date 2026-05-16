@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Formulario de reserva de castillos hinchables, atracciones y material para eventos — Castillos El Lobito (San Roque, Sotogrande, Estepona y Campo de Gibraltar).">
+  <meta name="theme-color" content="#0E8A8A">
+  <meta name="robots" content="noindex">
+  <title>Reserva tu castillo — Castillos El Lobito</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============================================================== -->
+  <!-- Hero — cabecera con degradado turquesa                         -->
+  <!-- ============================================================== -->
+  <header class="hero">
+    <div class="hero__inner">
+      <div class="hero__logo">
+        <img src="assets/logo-principal.png"
+             alt="Castillos El Lobito — Transportes, Castillos y Eventos">
+      </div>
+      <h1 class="hero__title">Reserva tu castillo</h1>
+      <p class="hero__subtitle">
+        Rellena el formulario y te confirmaremos disponibilidad por WhatsApp.
+      </p>
+      <ul class="hero__badges">
+        <li>15 años de experiencia</li>
+        <li>Material homologado</li>
+        <li>Seguro de R. Civil</li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page">
+
+    <!-- ============================================================ -->
+    <!-- Galería de atracciones                                       -->
+    <!-- ============================================================ -->
+    <section class="gallery" aria-label="Algunas de nuestras atracciones">
+      <h2 class="gallery__title">Diversión asegurada para todos</h2>
+      <div class="gallery__grid">
+        <img src="assets/galeria-1.jpg" loading="lazy"
+             alt="Pista hinchable acuática con tobogán y piscina">
+        <img src="assets/galeria-2.jpg" loading="lazy"
+             alt="Castillo hinchable temático de Barbie">
+        <img src="assets/galeria-3.jpg" loading="lazy"
+             alt="Castillo hinchable temático de cocodrilo">
+        <img src="assets/galeria-4.jpg" loading="lazy"
+             alt="Toro mecánico para eventos">
+      </div>
+    </section>
+
+    <main>
+
+      <!-- ========================================================== -->
+      <!-- Formulario de reserva                                      -->
+      <!-- ========================================================== -->
+      <form class="form" id="reserva-form" novalidate>
+
+        <!-- ===== Sección 1 — Datos del cliente ==================== -->
+        <section class="form-section" aria-labelledby="sec-1">
+          <div class="form-section__head">
+            <span class="form-section__num" aria-hidden="true">1</span>
+            <h2 class="form-section__title" id="sec-1">Datos del cliente</h2>
+          </div>
+
+          <div class="field" data-field="nombre">
+            <label class="field__label" for="nombre">
+              Nombre y apellidos <span class="required" aria-hidden="true">*</span>
+            </label>
+            <input type="text" id="nombre" name="nombre"
+                   placeholder="Ej. María García López"
+                   autocomplete="name"
+                   aria-required="true"
+                   aria-describedby="error-nombre">
+            <span class="field__error" id="error-nombre" role="alert"></span>
+          </div>
+
+          <div class="field" data-field="telefono">
+            <label class="field__label" for="telefono">
+              Teléfono <span class="required" aria-hidden="true">*</span>
+            </label>
+            <input type="tel" id="telefono" name="telefono"
+                   placeholder="Ej. 612345678"
+                   autocomplete="tel"
+                   inputmode="tel"
+                   aria-required="true"
+                   aria-describedby="error-telefono">
+            <span class="field__error" id="error-telefono" role="alert"></span>
+          </div>
+
+          <div class="field" data-field="dni">
+            <label class="field__label" for="dni">
+              DNI / NIE <span class="required" aria-hidden="true">*</span>
+            </label>
+            <input type="text" id="dni" name="dni"
+                   placeholder="Ej. 12345678A"
+                   autocomplete="off"
+                   aria-required="true"
+                   aria-describedby="error-dni">
+            <span class="field__error" id="error-dni" role="alert"></span>
+          </div>
+        </section>
+
+        <!-- ===== Sección 2 — Detalles del evento ================== -->
+        <section class="form-section" aria-labelledby="sec-2">
+          <div class="form-section__head">
+            <span class="form-section__num" aria-hidden="true">2</span>
+            <h2 class="form-section__title" id="sec-2">Detalles del evento</h2>
+          </div>
+
+          <div class="field" data-field="fecha">
+            <label class="field__label" for="fecha">
+              Fecha del evento <span class="required" aria-hidden="true">*</span>
+            </label>
+            <input type="date" id="fecha" name="fecha"
+                   aria-required="true"
+                   aria-describedby="error-fecha">
+            <span class="field__error" id="error-fecha" role="alert"></span>
+          </div>
+
+          <div class="field-row">
+            <div class="field" data-field="horaInicio">
+              <label class="field__label" for="horaInicio">
+                Hora de inicio <span class="required" aria-hidden="true">*</span>
+              </label>
+              <input type="time" id="horaInicio" name="horaInicio"
+                     aria-required="true"
+                     aria-describedby="error-horaInicio">
+              <span class="field__error" id="error-horaInicio" role="alert"></span>
+            </div>
+
+            <div class="field" data-field="horaFin">
+              <label class="field__label" for="horaFin">
+                Hora de fin <span class="required" aria-hidden="true">*</span>
+              </label>
+              <input type="time" id="horaFin" name="horaFin"
+                     max="20:00"
+                     aria-required="true"
+                     aria-describedby="error-horaFin">
+              <span class="field__error" id="error-horaFin" role="alert"></span>
+            </div>
+          </div>
+          <p class="field__hint">
+            La recogida del material se realiza hasta las 20:00 h como máximo.
+          </p>
+
+          <div class="field" data-field="tipoEvento">
+            <label class="field__label" for="tipoEvento">
+              Tipo de evento <span class="required" aria-hidden="true">*</span>
+            </label>
+            <select id="tipoEvento" name="tipoEvento"
+                    aria-required="true"
+                    aria-describedby="error-tipoEvento">
+              <option value="">— Selecciona una opción —</option>
+              <option value="Cumpleaños">Cumpleaños</option>
+              <option value="Comunión">Comunión</option>
+              <option value="Boda">Boda</option>
+              <option value="Fiesta de barrio">Fiesta de barrio</option>
+              <option value="Evento corporativo">Evento corporativo</option>
+              <option value="Colegio">Colegio</option>
+              <option value="Otro">Otro</option>
+            </select>
+            <span class="field__error" id="error-tipoEvento" role="alert"></span>
+          </div>
+        </section>
+
+        <!-- ===== Sección 3 — Ubicación e instalación ============== -->
+        <section class="form-section" aria-labelledby="sec-3">
+          <div class="form-section__head">
+            <span class="form-section__num" aria-hidden="true">3</span>
+            <h2 class="form-section__title" id="sec-3">Ubicación e instalación</h2>
+          </div>
+
+          <div class="field" data-field="direccion">
+            <label class="field__label" for="direccion">
+              Dirección exacta <span class="required" aria-hidden="true">*</span>
+            </label>
+            <textarea id="direccion" name="direccion" rows="2"
+                      placeholder="Calle, número, urbanización, localidad, código postal"
+                      autocomplete="street-address"
+                      aria-required="true"
+                      aria-describedby="error-direccion"></textarea>
+            <span class="field__error" id="error-direccion" role="alert"></span>
+          </div>
+
+          <div class="field" data-field="ubicacionTipo">
+            <span class="field__label" id="label-ubicacionTipo">
+              ¿Es interior o exterior? <span class="required" aria-hidden="true">*</span>
+            </span>
+            <div class="segmented" role="radiogroup"
+                 aria-labelledby="label-ubicacionTipo">
+              <input type="radio" id="ubic-interior" name="ubicacionTipo" value="Interior">
+              <label for="ubic-interior">Interior</label>
+              <input type="radio" id="ubic-exterior" name="ubicacionTipo" value="Exterior">
+              <label for="ubic-exterior">Exterior</label>
+            </div>
+            <span class="field__error" id="error-ubicacionTipo" role="alert"></span>
+          </div>
+
+          <div class="field" data-field="suelo">
+            <label class="field__label" for="suelo">
+              Tipo de suelo <span class="required" aria-hidden="true">*</span>
+            </label>
+            <select id="suelo" name="suelo"
+                    aria-required="true"
+                    aria-describedby="error-suelo">
+              <option value="">— Selecciona una opción —</option>
+              <option value="Césped">Césped</option>
+              <option value="Tierra">Tierra</option>
+              <option value="Hormigón o cemento">Hormigón o cemento</option>
+              <option value="Arena (playa)">Arena (playa)</option>
+              <option value="Parqué interior">Parqué interior</option>
+              <option value="Otro">Otro</option>
+            </select>
+            <span class="field__error" id="error-suelo" role="alert"></span>
+          </div>
+
+          <div class="field" data-field="enchufe">
+            <span class="field__label" id="label-enchufe">
+              ¿Hay un enchufe cerca (máx. 20 m)?
+              <span class="required" aria-hidden="true">*</span>
+            </span>
+            <div class="segmented" role="radiogroup"
+                 aria-labelledby="label-enchufe">
+              <input type="radio" id="enchufe-si" name="enchufe" value="Sí">
+              <label for="enchufe-si">Sí</label>
+              <input type="radio" id="enchufe-no" name="enchufe" value="No">
+              <label for="enchufe-no">No</label>
+            </div>
+            <span class="field__error" id="error-enchufe" role="alert"></span>
+          </div>
+
+          <div class="field" data-field="acceso">
+            <span class="field__label" id="label-acceso">
+              ¿Hay fácil acceso para el camión de montaje?
+              <span class="required" aria-hidden="true">*</span>
+            </span>
+            <div class="segmented" role="radiogroup"
+                 aria-labelledby="label-acceso">
+              <input type="radio" id="acceso-si" name="acceso" value="Sí">
+              <label for="acceso-si">Sí</label>
+              <input type="radio" id="acceso-no" name="acceso" value="No">
+              <label for="acceso-no">No</label>
+              <input type="radio" id="acceso-duda" name="acceso" value="No estoy seguro">
+              <label for="acceso-duda">No estoy seguro</label>
+            </div>
+            <span class="field__error" id="error-acceso" role="alert"></span>
+          </div>
+        </section>
+
+        <!-- ===== Sección 4 — Servicio solicitado ================== -->
+        <section class="form-section" aria-labelledby="sec-4">
+          <div class="form-section__head">
+            <span class="form-section__num" aria-hidden="true">4</span>
+            <h2 class="form-section__title" id="sec-4">Servicio solicitado</h2>
+          </div>
+
+          <div class="field" data-field="castillo">
+            <label class="field__label" for="castillo">
+              Castillo o material que desea alquilar
+              <span class="required" aria-hidden="true">*</span>
+            </label>
+            <textarea id="castillo" name="castillo" rows="3"
+                      placeholder="Indica los modelos del catálogo de WhatsApp que te interesan. Ej.: Castillo Patrulla Canina + Acuático Delfín"
+                      aria-required="true"
+                      aria-describedby="error-castillo"></textarea>
+            <span class="field__error" id="error-castillo" role="alert"></span>
+          </div>
+        </section>
+
+        <!-- ===== Sección 5 — Responsabilidad y notas ============== -->
+        <section class="form-section" aria-labelledby="sec-5">
+          <div class="form-section__head">
+            <span class="form-section__num" aria-hidden="true">5</span>
+            <h2 class="form-section__title" id="sec-5">Responsabilidad y notas</h2>
+          </div>
+
+          <div class="field" data-field="responsable">
+            <label class="field__label" for="responsable">
+              Persona adulta responsable durante el evento
+              <span class="required" aria-hidden="true">*</span>
+            </label>
+            <span class="field__hint">
+              Adulto encargado de supervisar el uso de las atracciones.
+            </span>
+            <input type="text" id="responsable" name="responsable"
+                   placeholder="Nombre completo del adulto responsable"
+                   autocomplete="name"
+                   aria-required="true"
+                   aria-describedby="error-responsable">
+            <span class="field__error" id="error-responsable" role="alert"></span>
+          </div>
+
+          <div class="field" data-field="observaciones">
+            <label class="field__label" for="observaciones">
+              Observaciones <span class="optional">(opcional)</span>
+            </label>
+            <textarea id="observaciones" name="observaciones" rows="4"
+                      placeholder="Cualquier indicación adicional, alergias, peticiones especiales..."></textarea>
+          </div>
+        </section>
+
+        <!-- ===== Sección 6 — Aceptación legal ===================== -->
+        <div class="legal-box">
+          <p class="legal-box__title">
+            <span aria-hidden="true">📄</span> Términos y Condiciones
+          </p>
+          <p class="legal-box__intro">
+            Antes de confirmar tu reserva, lee detenidamente nuestros Términos y
+            Condiciones de Alquiler. Cubren las normas de uso, la política de
+            cancelación, la protección de datos (RGPD), la responsabilidad y las
+            condiciones meteorológicas.
+          </p>
+
+          <a class="legal-link" href="terminos.html" target="_blank" rel="noopener">
+            Leer Términos y Condiciones
+          </a>
+
+          <div class="checkbox-field" id="field-terminos">
+            <input type="checkbox" id="terminos" name="terminos"
+                   aria-required="true" aria-describedby="error-terminos">
+            <label for="terminos">
+              He leído, comprendido y acepto los Términos y Condiciones de
+              Alquiler de Castillos El Lobito, así como la Política de
+              Protección de Datos conforme al RGPD (UE) 2016/679 y
+              LOPDGDD 3/2018. <span class="required" aria-hidden="true">*</span>
+            </label>
+          </div>
+          <span class="field__error" id="error-terminos" role="alert"></span>
+
+          <div class="checkbox-field" id="field-marketing">
+            <input type="checkbox" id="marketing" name="marketing">
+            <label for="marketing">
+              Acepto recibir comunicaciones comerciales sobre novedades,
+              promociones y eventos de Castillos El Lobito. (Opcional)
+            </label>
+          </div>
+        </div>
+
+        <!-- ===== Sección 7 — Botón de envío ======================= -->
+        <button type="submit" class="submit-btn" id="submit-btn">
+          <svg class="submit-btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.97L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.16 8.16 0 0 1-1.25-4.35c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.69 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42-.14-.01-.31-.01-.48-.01-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.74 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/>
+          </svg>
+          Confirmar reserva por WhatsApp
+        </button>
+        <span class="submit-note">
+          Se abrirá WhatsApp con tu solicitud lista para enviar al 692 96 36 95.
+        </span>
+
+      </form>
+
+      <!-- ========================================================== -->
+      <!-- Pantalla de éxito (oculta hasta el envío)                  -->
+      <!-- ========================================================== -->
+      <section class="success is-hidden" id="success-screen"
+               aria-live="polite" tabindex="-1">
+        <div class="success__icon" aria-hidden="true">✓</div>
+        <h2 class="success__title">¡Tu reserva está lista en WhatsApp!</h2>
+        <p class="success__text">
+          Pulsa <strong>Enviar</strong> en WhatsApp para que recibamos tu
+          solicitud. Te confirmaremos disponibilidad lo antes posible.
+        </p>
+        <p class="success__resend">
+          ¿No se ha abierto WhatsApp?
+          <a id="whatsapp-fallback" href="#" target="_blank" rel="noopener">
+            Abrir WhatsApp manualmente
+          </a>
+        </p>
+        <button type="button" class="btn-secondary" id="reset-btn">
+          Hacer otra reserva
+        </button>
+      </section>
+    </main>
+
+    <!-- ============================================================ -->
+    <!-- Pie de página                                                -->
+    <!-- ============================================================ -->
+    <footer class="site-footer">
+      <img class="site-footer__logo"
+           src="assets/logo-wa.png"
+           alt="Castillos El Lobito">
+      <p><strong>Transportes, Castillos y Eventos El Lobito</strong></p>
+      <p>Calle los Pinos, 10 — 11312 San Enrique de Guadiaro, Cádiz</p>
+      <p>
+        Teléfono: <a href="tel:+34692963695">692 96 36 95</a>
+      </p>
+      <p>
+        <a href="mailto:info@castillosellobito.com">info@castillosellobito.com</a>
+      </p>
+      <p class="site-footer__links">
+        <a href="https://facebook.com/castillosellobito" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://instagram.com/castillosellobito" target="_blank" rel="noopener">Instagram</a>
+        <a href="terminos.html" target="_blank" rel="noopener">Términos y Condiciones</a>
+      </p>
+      <p class="site-footer__legal">
+        Castillos El Lobito · San Enrique de Guadiaro, Cádiz
+      </p>
+    </footer>
+
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
